@@ -1,0 +1,99 @@
+Actor/Actress:
+Tom Hanks
+Meryl Streep
+Shah Rukh Khan
+Deepika Padukone
+Leonardo DiCaprio
+Scarlett Johansson
+Amitabh Bachchan
+Priyanka Chopra
+
+Cricket:
+Virat Kohli
+Sachin Tendulkar
+MS Dhoni
+Mithali Raj
+Jasprit Bumrah
+Smriti Mandhana
+Rohit Sharma
+Yuvraj Singh
+
+Movies:
+The Shawshank Redemption
+Dilwale Dulhania Le Jayenge
+Lagaan
+3 Idiots
+The Godfather
+Sholay
+Baahubali
+Parasite
+
+Things:
+Smartphone
+Bicycle
+Refrigerator
+Laptop
+Umbrella
+Headphones
+Water Bottle
+Backpack
+
+OTT:
+Netflix
+Amazon Prime
+Disney+ Hotstar
+Sony LIV
+Voot
+Zee5
+Apple TV+
+
+Superheroes:
+Superman
+Batman
+Spider-Man
+Iron Man
+Wonder Woman
+Shaktimaan
+Krrish
+Hulk
+Captain America
+
+Cities:
+Mumbai
+Delhi
+New York
+London
+Paris
+Tokyo
+Dubai
+Sydney
+
+Food:
+Pizza
+Biryani
+Burger
+Dosa
+Pasta
+Sushi
+Samosa
+Tacos
+
+Tech Companies:
+Google
+Apple
+Microsoft
+Amazon
+Meta
+Infosys
+TCS
+Reliance
+
+Animals:
+Lion
+Tiger
+Elephant
+Kangaroo
+Penguin
+Dolphin
+Peacock
+Cow
